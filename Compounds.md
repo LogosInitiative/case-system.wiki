@@ -1,0 +1,26 @@
+# Compounds
+
+Family Comparison Logla Prime does not have compound words in the sense that Loglan and Lojban has ... and lujvo. Prime's compound system is so regular that there is no need to predefine words of this sort, ascribing them a place in a dictionary (although there is nothing preventing such entries for clarity). Instead compounds are created on the fly.
+
+In Logla words can be joined together to form compounds. In some sense we can think of these compounds as new words. But the rules are so regular that it is not necessary to define them as such, filling up giant lexical tombs.
+
+Let's consider a compound from the words baj and kla. We can write a compound definition
+
+    kla - k1 (kao) goes to k2 (des) from k3 (fro) via k4 (via) using k5 (tol)
+    baj - b1 (kao) runs on b2 (surf) using limbs b3 (lem<tol)
+
+How would we interpret a conjoining of these two concepts? The trick is start with the definition of the head word and than match up case tags. If two tags are the same, they become the same argument. If not the argument is tacked on to the end.
+
+    baj kla - k1=b1 (kao) goes to k2 (des) from k3 (fro) via k4 (via) using k5 (tol)
+                               on b6 (surf) using limbs b7 (lem)
+
+Notice that lem of kla is a sub-type of tol as indicated in the definition with lem<tol. This means that in usage lem might be omitted and the tol place used in its stead. This can be done because context will almost always make it clear if lem is the intent even if tol is used. However, there may be cases where both places are required, and for this reason the arguments do not fully merge. So lem remains a part of the final definition, but consequently is required to move to the back of the argument list. Essentially a tail list is built up for all such arguments and is added only after all the other arguments are accounted.
+
+That is pretty much the crux for forming compounds. Sometimes words don't quite fit together as one might expect. Usually it is due to poor definition such as an incorrectly chosen case (or perhaps a hole in the case system that needs address!) but even so, the semantics of the words almost always are enough for the human mind to join words as they should. It seems almost second nature and is actually remarkable how easy it is after a little practice.
+
+There is one exceptional rule. When joining a word with another that is the source word of a case tag of the first, then it simply selects that tag from that word. An example will make this clear.
+
+    from kla
+    destination of going
+
+In a way it makes sense, as the word from is the source word of the case tag fro. So from and kla have no case tags in common. But since from is in essence a case tag, the result is that this tag take precedence and the other tags come after.
